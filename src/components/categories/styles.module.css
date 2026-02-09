@@ -1,0 +1,27 @@
+.categories {
+  background-color: #cde7ff;
+  padding: 107px 0 50px;
+}
+
+.categoriesContainer {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0 100px;
+}
+
+.categoriesTitle {
+  font-size: 32px;
+  font-weight: 600;
+  text-align: start;
+  margin-bottom: 43px;
+}
+
+@media (max-width: 768px) {
+  .categoriesContainer {
+    padding: 0 30px;
+  }
+
+  .categoriesTitle {
+    font-size: 24px;
+  }
+}
