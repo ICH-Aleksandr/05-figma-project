@@ -1,0 +1,39 @@
+.companies {
+  padding: 52px 100px;
+}
+
+.companiesContainer {
+  margin: 0 auto;
+}
+
+.companiesInner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.companiesText {
+  font-size: 16px;
+  color: #696969;
+  padding: 20px 0px;
+}
+
+.companiesList {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 42px;
+}
+
+@media (max-width: 1024px) {
+  .companiesInner {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .companiesList {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
