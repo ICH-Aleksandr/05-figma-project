@@ -1,0 +1,160 @@
+.header {
+  min-height: 700px;
+  display: flex;
+  align-items: first baseline;
+  justify-content: flex-start;
+  position: relative;
+  overflow: hidden;
+  padding: 100px;
+}
+
+.container {
+  max-width: 1130px;
+  text-align: left;
+  position: relative;
+  z-index: 2;
+  margin-right: auto;
+}
+
+.title {
+  font-size: 64px;
+  font-weight: 700;
+  margin-bottom: 50px;
+}
+
+.searchForm {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.searchContainer {
+  background: white;
+  box-shadow: 6px 5px 9px rgba(0, 0, 0, 0.35);
+  display: flex;
+  align-items: center;
+  max-width: 1320px;
+  width: 100%;
+  transition: box-shadow 0.3s ease;
+}
+
+.searchContainer:hover {
+  box-shadow: 6px 9px 12px rgba(0, 0, 0, 0.35);
+}
+
+.inputWrapper {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  padding: 12px 20px;
+  gap: 12px;
+}
+
+.searchInput {
+  border: none;
+  outline: none;
+  font-size: 16px;
+}
+
+.divider {
+  width: 1px;
+  height: 40px;
+  background-color: #e5e7eb;
+}
+
+.searchButton {
+  background-color: #274059;
+  color: white;
+  border: none;
+  padding: 16px 40px;
+  font-size: 22px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.searchButton:hover {
+  background-color: #2f577e;
+}
+
+.backgroundDecoration {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 800px;
+  height: 800px;
+  background-image: url("../../assets/headerBgImg/headerBgImg.png");
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: 1;
+  top: 100px;
+}
+
+@media (max-width: 768px) {
+  .header {
+    min-height: 600px;
+    padding: 100px 30px;
+  }
+
+  .title {
+    font-size: 40px;
+  }
+
+  .searchContainer {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .inputWrapper {
+    width: 100%;
+    padding: 6px;
+  }
+
+  .inputWrapper:last-of-type {
+    border-bottom: none;
+  }
+
+  .divider {
+    display: none;
+  }
+
+  .searchButton {
+    width: 100%;
+    margin-top: 8px;
+  }
+
+  .backgroundDecoration {
+    width: 600px;
+    height: 600px;
+    top: 190px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header {
+    min-height: 500px;
+  }
+
+  .title {
+    font-size: 32px;
+    margin-bottom: 30px;
+  }
+
+  .inputWrapper {
+    padding: 6px;
+  }
+
+  .searchInput {
+    font-size: 14px;
+  }
+
+  .searchButton {
+    font-size: 15px;
+  }
+
+  .backgroundDecoration {
+    display: none;
+  }
+}

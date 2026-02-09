@@ -1,0 +1,110 @@
+.headerNav {
+  padding: 30px 100px 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 100px;
+}
+
+.logo a {
+  font-size: 30px;
+  font-weight: 700;
+  color: #274059;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.logo a:hover {
+  color: #3b82f6;
+}
+
+.navLinks {
+  display: flex;
+  gap: 50px;
+  flex: 1;
+  justify-content: center;
+}
+
+.navLink {
+  color: #1a1a1a;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 400;
+  transition: color 0.3s ease;
+}
+
+.navLink:hover {
+  color: #3b82f6;
+  text-decoration: underline;
+}
+
+.authButtons {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.registerBtn,
+.loginBtn {
+  color: #1a1a1a;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 400;
+  padding: 8px 16px;
+  transition: color 0.3s ease;
+}
+
+.registerBtn:hover,
+.loginBtn:hover {
+  color: #3b82f6;
+}
+.loginBtn {
+  background-color: white;
+}
+
+@media (max-width: 768px) {
+  .headerNav {
+    align-items: baseline;
+    padding: 20px 30px;
+  }
+  .container {
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 15px;
+    margin-right: auto;
+  }
+  .logo {
+    margin-right: auto;
+  }
+  .navLinks {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .headerNav {
+    padding: 15px 20px;
+  }
+
+  .logo a {
+    font-size: 20px;
+  }
+
+  .navLink,
+  .registerBtn,
+  .loginBtn {
+    font-size: 14px;
+    padding: 8px 0px;
+  }
+
+  .navLinks {
+    gap: 15px;
+  }
+}
